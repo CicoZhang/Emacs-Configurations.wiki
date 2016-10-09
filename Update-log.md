@@ -6,5 +6,5 @@ Emacs is really awesome! Recently, I started my research in cloud, hosts coming 
 | Update Content | Operation in Machine | Push Time |
 | :---         |     :---:      |          ---: |
 | Upgrade f, ansible-doc; install `company-ansible`   | Ubuntu Desktop     | Oct.7, 2016    |
-|Optimized the initialization of `company-ansible` and `ansible-doc-mode`| |Ubuntu Desktop| Oct.9, 2016|
+|Optimized the initialization of `company-ansible` and `ansible-doc-mode` |Ubuntu Desktop| Oct.9, 2016|
 
