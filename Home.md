@@ -9,3 +9,4 @@ Emacs is really awesome! Recently, I started my research in cloud, hosts coming 
 |Optimized the initialization of `company-ansible` and `ansible-doc-mode` |Ubuntu Desktop| Oct.9, 2016|
 |Remove some files that should have not been staged| Ubuntu Desktop | Oct.11, 2016|
 |Org mode optimized| Ubuntu Desktop | Oct.17, 2016|
+|Org mode optimized| Ubuntu Desktop | Oct.19, 2016|
