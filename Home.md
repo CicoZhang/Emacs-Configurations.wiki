@@ -10,3 +10,4 @@ Emacs is really awesome! Recently, I started my research in cloud, hosts coming 
 |Remove some files that should have not been staged| Ubuntu Desktop | Oct.11, 2016|
 |Org mode optimized| Ubuntu Desktop | Oct.17, 2016|
 |Org mode optimized| Ubuntu Desktop | Oct.19, 2016|
+|gnupg folder is excluded for sync| Ubuntu Desktop | Oct.15, 2016|
